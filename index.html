@@ -136,27 +136,16 @@ body.noAnim .rays,body.noAnim .glow{display:none}
 .p-row img{width:26px;height:26px;border-radius:50%}
 .p-row .name{flex:1}.p-row .bet{width:80px;text-align:right}.p-row .x{width:50px;text-align:right;color:#4fc3f7}.p-row .win{width:85px;text-align:right;color:#4caf50}
 .footer{text-align:center;font-size:11px;color:#777;padding:10px}
-a[href*="netlify"],iframe[src*="netlify"],div[id*="netlify"],div[class*="netlify"]{display:none !important;visibility:hidden !important;opacity:0 !important;pointer-events:none !important}
 </style>
 </head>
 <body>
-<script>
-setInterval(()=>{
- document.querySelectorAll('*').forEach(el=>{
-  if(el.textContent && el.textContent.trim()==='Powered by Netlify'){
-   let p=el; for(let i=0;i<4;i++){ if(p) p=p.parentElement; }
-   if(p) p.remove(); el.remove();
-  }
-  if(el.tagName==='A' && el.href && el.href.includes('netlify')) el.remove();
- });
-},100);
-</script>
 <!-- PLANE SYMBOL - TUMHARA WALA HI HAI, KUCH CHANGE NAHI -->
 <svg style="display:none" xmlns="http://www.w3.org/2000/svg"><defs><filter id="redGlow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter><symbol id="newPlaneSymbol" viewBox="0 0 1411 1247"><g fill="#ff101b" filter="url(#redGlow)" fill-rule="evenodd"><path d="M630 1237 L639 1243 L810 1244 L829 1242 L834 1232 L832 1227 L826 1224 L638 1224 L631 1228Z M956 1171 L954 1166 L948 1163 L536 1163 L528 1165 L525 1174 L529 1180 L536 1183 L947 1183 L954 1180Z M1240 959 L1214 959 L1185 988 L1180 982 L1178 969 L1169 959 L1161 957 L1142 961 L1123 980 L1114 997 L1116 1004 L1129 1007 L1141 997 L1147 997 L1151 1001 L1147 1031 L1126 1091 L1125 1105 L1128 1112 L1143 1115 L1153 1108 L1159 1099 L1161 1087 L1182 1033 L1202 1003 L1212 994 L1234 997 L1243 991 L1248 983 L1248 972Z M1063 959 L1025 958 L1004 967 L976 994 L964 1015 L956 1046 L958 1076 L970 1100 L993 1115 L1022 1116 L1042 1112 L1069 1093 L1091 1063 L1099 1041 L1099 999 L1084 974Z M1052 979 L1062 988 L1065 996 L1065 1027 L1057 1051 L1053 1055 L1051 1067 L1043 1080 L1026 1094 L1018 1097 L1000 1094 L990 1077 L990 1056 L1004 1008 L1030 980Z M570 958 L552 959 L545 972 L545 980 L558 1003 L552 1033 L531 1063 L512 1080 L502 1083 L490 1083 L481 1078 L478 1072 L478 1050 L494 1009 L511 981 L518 975 L518 959 L450 958 L426 981 L417 997 L415 1009 L416 1023 L426 1031 L436 1031 L444 1025 L442 998 L446 992 L458 988 L472 988 L478 994 L457 1034 L449 1056 L449 1095 L458 1109 L483 1118 L508 1113 L529 1099 L552 1072 L579 1023 L585 998 L584 974Z M837 958 L823 955 L805 965 L784 967 L748 986 L719 1013 L686 1063 L674 1057 L667 1058 L652 1075 L642 1077 L639 1071 L641 1060 L668 996 L671 970 L667 961 L659 957 L637 959 L624 967 L607 987 L609 997 L627 997 L629 1002 L614 1048 L602 1072 L602 1110 L610 1116 L625 1116 L647 1107 L679 1073 L683 1077 L686 1101 L694 1111 L702 1115 L717 1115 L737 1107 L756 1088 L766 1084 L770 1086 L772 1105 L781 1114 L798 1115 L815 1106 L837 1078 L842 1065 L840 1057 L832 1055 L814 1073 L807 1073 L805 1067 L818 1019 L837 969Z M790 993 L791 1010 L771 1044 L742 1075 L734 1080 L724 1080 L719 1068 L724 1051 L737 1028 L765 1000 L779 993Z M923 924 L904 926 L892 957 L869 960 L862 967 L862 977 L866 983 L881 989 L857 1083 L858 1103 L861 1110 L869 1115 L891 1115 L910 1107 L942 1076 L940 1067 L930 1065 L908 1081 L896 1082 L892 1079 L895 1052 L916 987 L950 984 L957 976 L957 968 L952 961 L931 959 L926 955 L928 930Z M669 865 L657 872 L654 879 L655 893 L659 900 L665 903 L679 903 L690 892 L690 878 L687 871Z M355 864 L340 864 L334 870 L326 887 L294 932 L273 970 L263 981 L211 1067 L193 1087 L174 1095 L169 1100 L168 1107 L171 1112 L245 1113 L251 1107 L249 1097 L235 1091 L231 1082 L261 1028 L274 1020 L305 1019 L329 1020 L335 1027 L336 1085 L329 1093 L316 1098 L316 1109 L325 1114 L390 1114 L396 1110 L395 1097 L379 1088 L374 1079 L360 878Z M325 938 L330 957 L331 991 L321 997 L303 997 L291 993 L290 986 L295 974 L313 947Z M1035 401 L1010 372 L995 368 L942 391 L898 406 L892 411 L876 414 L857 425 L845 428 L837 436 L864 444 L884 445 L976 466 L999 467 L1008 462 L1035 410Z M1083 340 L1071 365 L1059 363 L1047 350 L1036 350 L1033 353 L1033 358 L1051 381 L1053 391 L1057 394 L1057 405 L1038 447 L1035 461 L1047 459 L1058 453 L1074 425 L1084 425 L1095 434 L1106 432 L1105 421 L1094 411 L1084 395Z M1255 407 L1207 297 L1196 278 L1180 264 L1160 258 L1122 262 L1034 284 L1029 288 L1011 290 L981 302 L930 312 L892 310 L845 291 L820 291 L754 318 L680 364 L664 379 L657 391 L657 416 L667 419 L690 419 L703 424 L770 425 L787 413 L824 396 L850 380 L903 357 L910 351 L1009 309 L1039 301 L1062 290 L1114 280 L1142 280 L1147 282 L1159 297 L1163 314 L1173 332 L1183 362 L1220 436 L1214 442 L1208 442 L1195 434 L1176 434 L1148 453 L1103 475 L1087 486 L1076 489 L1071 494 L1061 496 L1012 520 L994 526 L979 527 L938 511 L934 504 L932 484 L927 480 L902 474 L863 471 L817 461 L753 454 L723 447 L690 445 L681 441 L649 439 L574 426 L541 424 L534 420 L508 419 L489 414 L444 411 L420 406 L377 407 L368 412 L357 413 L335 427 L324 438 L323 451 L371 499 L387 499 L406 488 L419 486 L424 492 L422 506 L362 540 L314 563 L302 580 L298 609 L312 608 L346 589 L383 574 L385 570 L416 558 L427 562 L436 571 L436 577 L432 582 L414 590 L405 599 L406 608 L417 607 L465 582 L488 574 L493 569 L528 556 L531 559 L531 566 L523 574 L459 605 L458 608 L446 612 L432 622 L418 626 L415 630 L406 632 L299 685 L287 687 L266 686 L244 677 L192 644 L161 617 L119 589 L85 589 L63 598 L28 619 L24 628 L30 631 L66 615 L74 615 L78 619 L59 636 L12 659 L2 672 L1 683 L3 689 L10 691 L50 672 L65 678 L153 765 L176 779 L181 774 L181 768 L98 678 L97 669 L100 665 L110 662 L126 664 L165 691 L191 705 L250 718 L253 722 L250 726 L217 746 L214 755 L216 759 L223 760 L351 707 L367 703 L370 699 L379 698 L483 652 L495 649 L511 650 L536 670 L561 671 L667 635 L672 630 L681 629 L722 611 L735 609 L868 550 L927 550 L929 553 L926 561 L909 569 L900 570 L826 598 L805 609 L789 612 L713 643 L676 653 L672 657 L657 660 L598 684 L480 720 L452 732 L305 774 L221 791 L170 794 L147 806 L146 811 L150 819 L159 826 L183 827 L188 830 L193 841 L200 844 L214 843 L844 648 L849 644 L859 643 L888 631 L966 607 L1027 581 L1036 580 L1053 569 L1063 568 L1167 519 L1233 478 L1255 451Z M447 426 L453 423 L494 426 L509 431 L543 433 L559 438 L634 446 L656 452 L701 456 L761 467 L842 473 L865 480 L907 487 L910 496 L908 504 L898 514 L882 519 L866 519 L791 502 L737 494 L718 487 L699 486 L631 469 L536 452 L497 440 L467 436 L450 431Z M825 332 L825 339 L817 345 L742 380 L704 380 L696 376 L703 363 L742 342 L746 337 L787 324 L812 324Z M816 305 L823 301 L835 300 L849 303 L894 323 L899 333 L891 342 L846 364 L835 366 L829 361 L832 353 L853 341 L856 332 L850 327 L820 316 L816 312Z M1119 42 L1119 55 L1128 91 L1133 99 L1141 133 L1155 171 L1183 226 L1199 249 L1210 274 L1221 288 L1231 291 L1228 305 L1245 354 L1258 370 L1266 373 L1263 382 L1264 396 L1283 447 L1285 463 L1297 493 L1299 508 L1323 544 L1324 539 L1319 532 L1318 524 L1327 524 L1353 560 L1365 571 L1374 587 L1386 599 L1388 607 L1399 619 L1401 629 L1397 637 L1387 636 L1382 625 L1380 632 L1390 649 L1395 652 L1401 651 L1407 643 L1406 620 L1392 558 L1386 548 L1384 533 L1371 496 L1367 492 L1358 467 L1296 359 L1289 355 L1291 339 L1303 321 L1306 304 L1296 298 L1266 296 L1257 291 L1260 279 L1255 253 L1249 243 L1221 148 L1216 143 L1207 122 L1204 121 L1204 130 L1200 137 L1192 133 L1131 51Z M1291 303 L1291 306 L1279 316 L1261 324 L1244 325 L1239 320 L1238 309 L1240 304 L1246 301 L1277 300Z M1129 4 L1122 2 L1116 10 L1117 20 L1130 15 L1132 11Z"/></g></symbol></defs></svg>
 <div id="connectBox" style="position:fixed;inset:0;background:#05050a;z-index:1000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px"><div style="width:40px;height:40px;border:4px solid #333;border-top:4px solid #ff1a2a;border-radius:50%;animation:spin 1s linear infinite"></div><div style="font-size:20px;font-weight:900">Connecting...</div><div id="connectUid" style="font-size:12px;color:#888">Checking User ID...</div><style>@keyframes spin{to{transform:rotate(360deg)}}</style></div>
 <div id="splash" style="display:none"><svg class="newPlane" viewBox="0 0 1411 1247"><use href="#newPlaneSymbol"/></svg><h1>Aviator</h1><div class="lines"><div></div><div></div></div><p>LOADING...</p></div>
 <div id="toastBox"></div>
-<audio id="sndMusic" preload="auto" autoplay loop src="https://files.catbox.moe/9dpvdu"></audio>
+<div id="winCard" style="display:none;position:fixed;top:40%;left:50%;transform:translate(-50%,-50%);background:#00c853;color:#fff;padding:20px 30px;border-radius:16px;text-align:center;z-index:500;box-shadow:0 0 30px rgba(0,200,83,.8)"><div id="winCardAmt" style="font-size:32px;font-weight:900">0 PKR</div></div>
+<audio id="sndMusic" preload="auto" autoplay muted loop playsinline src="https://files.catbox.moe/9dpvdu"></audio>
 <div id="menuOverlay" onclick="closeMenu()"></div>
 <div id="menuDrawer">
   <div class="menuTopTitle">Settings<small>Sound & Music alag alag hain</small></div>
@@ -271,7 +260,8 @@ async function startFlow(){
 }
 startFlow();
 function toggleSound(){soundOn=!soundOn;let sb=document.getElementById("soundBtn"); if(sb){sb.innerText=soundOn?"🔊":"🔇"; sb.classList.toggle("off",!soundOn);} let ts=document.getElementById("tSound"); if(ts) ts.classList.toggle("on",soundOn);}
-function playMusic(){let m=document.getElementById("sndMusic");if(!m||!musicOn)return;if(m.paused){m.volume=0.6;m.play().catch(()=>{});}}
+function playMusic(){let m=document.getElementById("sndMusic");if(!m||!musicOn)return;m.muted=false;m.volume=0.6;if(m.paused){m.play().catch(()=>{setTimeout(playMusic,500);});}}
+setInterval(()=>{let m=document.getElementById("sndMusic");if(m&&musicOn&&m.paused){m.muted=false;m.play().catch(()=>{});}},1000);
 function stopMusic(){let m=document.getElementById("sndMusic");if(m) m.pause();}
 document.addEventListener('click',()=>{ playMusic(); getCtx(); });
 document.addEventListener('touchstart',()=>{ playMusic(); getCtx(); });
@@ -297,6 +287,7 @@ crashedAt=mult; crash(flyIv); return;
 }
 let win=b.amt*mult;
 balance+=win;
+let wc=document.getElementById("winCard");document.getElementById("winCardAmt").innerText=fmt(win)+" PKR";wc.style.display="block";setTimeout(()=>{wc.style.display="none";},2000);
 s999_update(Math.round(win));
 totalWin+=win;
 myHistory.unshift({amt:b.amt,x:mult.toFixed(2)+"x",win:win-b.amt});
@@ -316,4 +307,4 @@ function crash(iv){ clearInterval(iv);playing=false; document.getElementById("mu
 startRound();
 </script>
 </body>
-</html>
+ </html>
