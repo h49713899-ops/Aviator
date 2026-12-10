@@ -244,7 +244,9 @@ function detectCUR(){
   let q = (qs.get('cur')||qs.get('currency')||qs.get('country')||'').toUpperCase();
   if(q==='IDR'||q==='ID'||q==='INDONESIA') return 'IDR';
   if(q==='PKR'||q==='PK'||q==='PAKISTAN') return 'PKR';
-  let u = (UID||'').toUpperCase();
+    let u = (UID||'').toUpperCase();
+  if(u.startsWith('62')) return 'IDR';
+  if(u.startsWith('92')) return 'PKR';
   if(u.startsWith('ID')||u.includes('_ID_')||u.includes('-ID-')||u.includes('_ID-')||u.includes('-ID_')) return 'IDR';
   if(u.startsWith('PK')||u.includes('_PK_')||u.includes('-PK-')||u.includes('_PK-')||u.includes('-PK_')) return 'PKR';
   if(UID){ let s = localStorage.getItem('s999_cur_'+UID); if(s==='IDR'||s==='PKR') return s; }
